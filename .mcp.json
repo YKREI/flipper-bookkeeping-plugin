@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flipper-bookkeeping": {
+      "type": "http",
+      "url": "https://flipperbookkeeping.com/mcp"
+    }
+  }
+}
