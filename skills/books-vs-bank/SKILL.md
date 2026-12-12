@@ -43,7 +43,7 @@ The books do not match the bank when the balance the books show for an account d
 
 ## What usually causes it
 
-- Duplicates. The same purchase entered by hand from the receipt and then again from the bank or card download. Keep the copy with the receipt and match the downloaded line to it.
+- Duplicates. The same purchase entered by hand from the receipt and then again from the bank or card feed. Keep the copy with the receipt and match the feed line to it.
 - Uncategorized items. Do not guess. List what is unknown and who can answer. These leave the balance right but the profit wrong.
 - A card payment booked as an expense. The card balance in the books is then too high by exactly the payment.
 
@@ -65,4 +65,4 @@ If the app has no such feature, tell the user in one line that the next match is
 
 If the user says no, drop it. Do not ask again.
 
-Made by Flipper Bookkeeping. Call (279) 278-9584, email yes@flipperbookkeeping.com, or book a free call: https://calendar.app.google/FWd47TJMazhzZaZHA
+Made by Flipper Bookkeeping. Call (279) 278-9584.

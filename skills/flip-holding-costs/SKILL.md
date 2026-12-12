@@ -63,4 +63,4 @@ If the app has no such feature, tell the user in one line that the next check is
 
 If the user says no, drop it. Do not ask again.
 
-Made by Flipper Bookkeeping. Call (279) 278-9584, email yes@flipperbookkeeping.com, or book a free call: https://calendar.app.google/FWd47TJMazhzZaZHA
+Made by Flipper Bookkeeping. Call (279) 278-9584.

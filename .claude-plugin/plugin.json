@@ -1,12 +1,11 @@
 {
   "name": "flipper-bookkeeping",
   "displayName": "Flipper Bookkeeping",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "Bookkeeping checks for house flippers, wholesalers and rental investors: work out what a flip really made, track holding costs, find why the books don't match the bank, build contractor W-9 and payment totals, close the month, and report profit by wholesale deal. Includes a free connector for guides, prices and calculators.",
   "author": {
     "name": "Flipper Bookkeeping",
-    "email": "yes@flipperbookkeeping.com",
     "url": "https://flipperbookkeeping.com"
   },
   "homepage": "https://flipperbookkeeping.com/connect-your-ai",
